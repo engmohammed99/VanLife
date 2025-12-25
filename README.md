@@ -1,19 +1,71 @@
-# Getting Started
-Install the dependencies and run the project
+# VanLife 🚐
+
+VanLife is a modern web application for browsing and renting camper vans. It features a public catalog of vans with advanced filtering options and a dedicated host dashboard for owners to manage their fleet, track income, and view customer reviews.
+
+## ✨ Features
+
+- **Van Catalog**: Explore a wide variety of vans (Simple, Rugged, Luxury).
+- **Advanced Filtering**: Filter vans by type to find the perfect match for your trip.
+- **Detailed Van Profiles**: View high-quality images, descriptions, and pricing for each van.
+- **Host Dashboard**:
+  - **Income Overview**: Track earnings and view income charts.
+  - **Van Management**: List and manage your own fleet of vans.
+  - **Reviews**: Read through customer feedback and overall ratings.
+- **Responsive Design**: Fully optimized for various screen sizes.
+- **Client-side Routing**: Seamless navigation using React Router 6.
+- **Mock API**: Fully functional data fetching using MirageJS.
+
+## 🛠️ Technology Stack
+
+- **Frontend**: [React](https://reactjs.org/) (v18)
+- **Routing**: [React Router 6](https://reactrouter.com/) (utilizing nested routes and search params)
+- **Styling**: Vanilla CSS
+- **API Mocking**: [MirageJS](https://miragejs.com/)
+- **Build Tool**: [Vite](https://vitejs.dev/)
+
+## 🚀 Getting Started
+
+Follow these steps to get the project up and running locally.
+
+### Prerequisites
+
+- Node.js (Latest LTS recommended)
+- npm
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/van-life.git
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd van-life
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+### Running the App
+
+Start the development server:
+```bash
+npm run dev
 ```
-npm install
-npm start
-```
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+The application will be available at `http://localhost:5173`.
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
+## 📂 Project Structure
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+- `pages/`: Individual page components (Home, About, Vans, Host, etc.)
+- `components/`: Reusable UI components and Layouts.
+- `server.js`: MirageJS configuration and mock data seeds.
+- `api.js`: Data fetching logic.
 
-Happy Coding!
+## 📜 License
+
+Distributed under the MIT License.
+
+---
+*Created as part of the Scrimba Frontend Career Path.*
